@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Chaotic Friendship Birthday 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#0f172a,#1e1b4b,#3b0764);
+    color:white;
+    overflow-x:hidden;
+}
+
+/* Animated Background */
+
+body::before{
+    content:'';
+    position:fixed;
+    width:200%;
+    height:200%;
+    background:
+    radial-gradient(circle, rgba(255,255,255,0.08) 1px, transparent 1px);
+    background-size:40px 40px;
+    animation:bgMove 25s linear infinite;
+    z-index:-2;
+}
+
+@keyframes bgMove{
+    from{
+        transform:translate(0,0);
+    }
+    to{
+        transform:translate(-100px,-100px);
+    }
+}
+
+/* Floating Hearts */
+
+.hearts span{
+    position:fixed;
+    bottom:-50px;
+    font-size:20px;
+    animation:floatHearts linear forwards;
+    opacity:0.8;
+    z-index:-1;
+}
+
+@keyframes floatHearts{
+    0%{
+        transform:translateY(0) rotate(0deg);
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-120vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+/* Header */
+
+header{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.small-text{
+    letter-spacing:4px;
+    color:#f9a8d4;
+    margin-bottom:20px;
+    animation:fadeIn 2s ease;
+}
+
+h1{
+    font-size:5rem;
+    font-family:'Dancing Script',cursive;
+    text-shadow:0 0 20px rgba(255, 255, 255, 0.7);
+    animation:glowText 2s infinite alternate;
+}
+
+.glow{
+    color:#ff9ff3;
+}
+
+@keyframes glowText{
+    from{
+        text-shadow:0 0 10px #ffffff;
+    }
+    to{
+        text-shadow:0 0 30px #ff9ff3;
+    }
+}
+
+.subtitle{
+    margin-top:25px;
+    max-width:700px;
+    line-height:1.8;
+    font-size:1.2rem;
+    color:#beb426;
+    animation:fadeIn 3s ease;
+}
+
+.hero-btn{
+    margin-top:40px;
+    padding:18px 40px;
+    border:none;
+    border-radius:50px;
+    background:linear-gradient(45deg,#a366f4,#c68113);
+    color:white;
+    font-size:1.1rem;
+    cursor:pointer;
+    transition:0.4s;
+    font-weight:600;
+    box-shadow:0 0 25px rgba(190, 10, 10, 0.5);
+    animation:pulseBtn 2s infinite;
+}
+
+.hero-btn:hover{
+    transform:scale(1.1);
+    box-shadow:0 0 40px rgba(236,72,153,0.9);
+}
+
+@keyframes pulseBtn{
+    0%{
+        transform:scale(1);
+    }
+    50%{
+        transform:scale(1.05);
+    }
+    100%{
+        transform:scale(1);
+    }
+}
+
+/* Love Note */
+
+.love-note{
+    margin:50px auto;
+    width:90%;
+    max-width:850px;
+    background:linear-gradient(135deg,#ff4d6d,#ff85a1,#a855f7,#7c3aed);
+    background-size:400% 400%;
+    animation:gradientMove 10s ease infinite;
+    border-radius:35px;
+    padding:45px;
+    text-align:center;
+    position:relative;
+    overflow:hidden;
+    transition:0.5s;
+    box-shadow:
+        0 0 25px rgba(255,105,180,0.5),
+        0 0 50px rgba(168,85,247,0.35);
+}
+
+.love-note:hover{
+    transform:translateY(-10px) scale(1.02);
+}
+
+@keyframes gradientMove{
+    0%{
+        background-position:0% 50%;
+    }
+    50%{
+        background-position:100% 50%;
+    }
+    100%{
+        background-position:0% 50%;
+    }
+}
+
+.love-note::after{
+    content:'💖';
+    position:absolute;
+    right:25px;
+    top:20px;
+    font-size:2rem;
+    opacity:0.5;
+    animation:floatHeart 3s ease-in-out infinite;
+}
+
+@keyframes floatHeart{
+    0%{
+        transform:translateY(0px);
+    }
+    50%{
+        transform:translateY(-10px);
+    }
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+.love-note h2{
+    font-size:3rem;
+    margin-bottom:20px;
+    font-family:'Dancing Script',cursive;
+}
+
+.love-note p{
+    line-height:2;
+    font-size:1.1rem;
+    color:#fff5f7;
+}
+
+/* Gallery */
+
+.gallery{
+    width:90%;
+    max-width:1000px;
+    margin:60px auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:rgba(255,255,255,0.08);
+    border-radius:25px;
+    overflow:hidden;
+    transition:0.4s;
+    backdrop-filter:blur(8px);
+    border:1px solid rgba(255,255,255,0.15);
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.03);
+    box-shadow:0 0 30px rgba(255,255,255,0.2);
+}
+
+.card img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+
+.card p{
+    padding:20px;
+    text-align:center;
+    color:#fce7f3;
+}
+
+/* Friendship Zone */
+
+.reasons{
+    width:90%;
+    max-width:900px;
+    margin:80px auto;
+}
+
+.reasons h2{
+    text-align:center;
+    font-size:3rem;
+    margin-bottom:50px;
+    color:#f9a8d4;
+    font-family:'Dancing Script',cursive;
+    text-shadow:0 0 20px rgba(249,168,212,0.8);
+}
+
+.reason-box{
+    margin:25px 0;
+    padding:28px;
+    border-radius:25px;
+    transition:0.4s;
+    position:relative;
+    overflow:hidden;
+    backdrop-filter:blur(15px);
+    animation:fadeUp 1s ease forwards;
+    opacity:0;
+    border:1px solid rgba(255,255,255,0.2);
+    color:white;
+    cursor:pointer;
+}
+
+.reason-box:nth-child(2){background:linear-gradient(135deg,#ff4d6d,#ff758f);}
+.reason-box:nth-child(3){background:linear-gradient(135deg,#7c3aed,#a855f7);}
+.reason-box:nth-child(4){background:linear-gradient(135deg,#ff9966,#ff5e62);}
+.reason-box:nth-child(5){background:linear-gradient(135deg,#06beb6,#48b1bf);}
+.reason-box:nth-child(6){background:linear-gradient(135deg,#f953c6,#b91d73);}
+.reason-box:nth-child(7){background:linear-gradient(135deg,#43cea2,#185a9d);}
+.reason-box:nth-child(8){background:linear-gradient(135deg,#f7971e,#ffd200); color:#222;}
+.reason-box:nth-child(9){background:linear-gradient(135deg,#fc466b,#3f5efb);}
+.reason-box:nth-child(10){background:linear-gradient(135deg,#00c9ff,#92fe9d);}
+.reason-box:nth-child(11){background:linear-gradient(135deg,#ff6a00,#ee0979);}
+
+@keyframes fadeUp{
+    from{
+        transform:translateY(40px);
+        opacity:0;
+    }
+    to{
+        transform:translateY(0);
+        opacity:1;
+    }
+}
+
+.reason-box:hover{
+    transform:translateY(-12px) scale(1.03) rotate(-1deg);
+    box-shadow:
+        0 0 25px rgba(255,255,255,0.25),
+        0 0 50px rgba(236,72,153,0.45);
+}
+
+.reason-box::after{
+    content:'✨';
+    position:absolute;
+    right:20px;
+    top:15px;
+    font-size:1.5rem;
+    opacity:0.5;
+}
+
+@keyframes wiggle{
+    0%{transform:rotate(0deg);}
+    25%{transform:rotate(1deg);}
+    50%{transform:rotate(-1deg);}
+    100%{transform:rotate(0deg);}
+}
+
+/* Final Section */
+
+.final{
+    text-align:center;
+    padding:100px 20px;
+}
+
+.final h2{
+    font-size:4rem;
+    color:#f9a8d4;
+    font-family:'Dancing Script',cursive;
+}
+
+.final p{
+    margin-top:20px;
+    font-size:1.2rem;
+    line-height:2;
+    color:#fce7f3;
+}
+
+.signature{
+    margin-top:40px;
+    font-size:1.5rem;
+    color:#ff9ff3;
+}
+
+/* Popup */
+
+.popup{
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%) scale(0);
+    background:linear-gradient(135deg,#ff4d6d,#7c3aed);
+    padding:35px;
+    border-radius:30px;
+    text-align:center;
+    z-index:9999;
+    transition:0.5s;
+    width:90%;
+    max-width:420px;
+}
+
+.popup.show{
+    transform:translate(-50%,-50%) scale(1);
+}
+
+.popup-img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+    border-radius:20px;
+    margin-bottom:20px;
+}
+
+.popup h3{
+    font-size:2rem;
+    margin-bottom:15px;
+    font-family:'Dancing Script',cursive;
+}
+
+.popup p{
+    line-height:1.8;
+}
+
+/* Music Tag */
+
+.music-tag{
+    position:fixed;
+    top:20px;
+    right:20px;
+    background:rgba(255,255,255,0.1);
+    padding:10px 20px;
+    border-radius:50px;
+    backdrop-filter:blur(10px);
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:rgba(0,0,0,0.3);
+    color:#fbcfe8;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@media(max-width:700px){
+
+    h1{
+        font-size:3rem;
+    }
+
+    .love-note h2,
+    .reasons h2,
+    .final h2{
+        font-size:2.3rem;
+    }
+
+}
+
+/* --- ADDED CAKE STYLING --- */
+.cake-section {
+    text-align: center;
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.cake-section h2 {
+    font-size: 3rem;
+    margin-bottom: 40px;
+    color: #f9a8d4;
+    font-family: 'Dancing Script', cursive;
+    text-shadow: 0 0 20px rgba(249,168,212,0.8);
+}
+
+.cake-container {
+    position: relative;
+    width: 250px;
+    height: 250px;
+    margin: 20px auto;
+}
+
+.cake-plate {
+    width: 270px;
+    height: 15px;
+    background: #e2e8f0;
+    border-radius: 50px;
+    position: absolute;
+    bottom: 10px;
+    left: -10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.cake-tier {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 15px 15px 5px 5px;
+}
+
+.tier-bottom {
+    width: 220px;
+    height: 90px;
+    background: #f472b6;
+    bottom: 25px;
+    box-shadow: inset 0 -15px 0 #db2777;
+}
+
+.tier-top {
+    width: 160px;
+    height: 75px;
+    background: #f43f5e;
+    bottom: 115px;
+    box-shadow: inset 0 -12px 0 #e11d48;
+}
+
+.frosting {
+    width: 100%;
+    height: 20px;
+    background: #ffffff;
+    border-radius: 15px 15px 0 0;
+    position: absolute;
+    top: 0;
+}
+
+.candle {
+    width: 12px;
+    height: 45px;
+    background: linear-gradient(to right, #60a5fa, #3b82f6);
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 190px;
+    border-radius: 3px;
+}
+
+.candle-wick {
+    width: 2px;
+    height: 8px;
+    background: #475569;
+    position: absolute;
+    top: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.candle-flame {
+    width: 16px;
+    height: 24px;
+    background: radial-gradient(circle at bottom, #ffedd5, #f97316);
+    border-radius: 50% 50% 20% 20% / 60% 60% 40% 40%;
+    position: absolute;
+    top: -32px;
+    left: 50%;
+    transform: translateX(-50%);
+    animation: flicker 0.6s infinite alternate;
+    box-shadow: 0 0 20px #f97316;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+@keyframes flicker {
+    0% { transform: translateX(-50%) scale(1) rotate(-2deg); }
+    100% { transform: translateX(-50%) scale(1.08) rotate(2deg); }
+}
+
+.candle.blown-out .candle-flame {
+    opacity: 0;
+    transform: translateX(-50%) scale(0);
+    pointer-events: none;
+}
+
+.smoke {
+    position: absolute;
+    top: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 10px;
+    height: 10px;
+    background: rgba(255,255,255,0.4);
+    border-radius: 50%;
+    opacity: 0;
+}
+
+.candle.blown-out .smoke {
+    animation: puff 1.5s ease-out forwards;
+}
+
+@keyframes puff {
+    0% { opacity: 0; transform: translateX(-50%) translateY(0) scale(1); filter: blur(0px); }
+    20% { opacity: 0.7; transform: translateX(-40%) translateY(-10px) scale(1.5); filter: blur(1px); }
+    100% { opacity: 0; transform: translateX(-60%) translateY(-40px) scale(3); filter: blur(4px); }
+}
+
+.blow-btn {
+    margin-top: 30px;
+    padding: 14px 35px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(45deg, #ec4899, #8b5cf6);
+    color: white;
+    font-size: 1.05rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(236,72,153,0.4);
+    transition: 0.3s ease;
+}
+
+.blow-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px rgba(139,92,246,0.6);
+}
+
+/* Music Tag Upgrade */
+.music-tag{
+    position:fixed;
+    top:20px;
+    right:20px;
+    background:rgba(255, 255, 255, 0.15);
+    padding:10px 20px;
+    border-radius:50px;
+    backdrop-filter:blur(10px);
+    z-index: 10000;
+    cursor: pointer;
+    border: 1px solid rgba(255,255,255,0.2);
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+.music-tag:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+
+
+/* --- MYSTERY RIGGED GIFT BOXES STYLING --- */
+.gift-section {
+    text-align: center;
+    margin: 60px auto;
+    width: 90%;
+    max-width: 800px;
+}
+.gift-section h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 3rem;
+    color: hsl(340, 69%, 54%);
+    margin-bottom: 30px;
+}
+.boxes-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+.gift-box {
+    background: linear-gradient(135deg, #3b0764, #1e1b4b);
+    border: 2px dashed #0a9365;
+    border-radius: 20px;
+    width: 160px;
+    height: 160px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.4s;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+.gift-box:hover {
+    transform: translateY(-10px) scale(1.05);
+    border-color: #ac1047;
+    box-shadow: 0 15px 30px rgba(160, 174, 77, 0.511);
+}
+.gift-box .icon {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    animation: wobble 2s infinite;
+}
+@keyframes wobble {
+    0%, 100% { transform: rotate(0deg); }
+    50% { transform: rotate(10deg); }
+}
+.gift-box p {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>
+Happy Birthday <span class="glow">My Love ❤️✨</span>
+</h1>
+
+<p class="subtitle">
+7 years, countless memories, endless laughter, and a lifetime more to create together 💕
+</p>
+
+<button class="hero-btn" id="surpriseBtn">
+Open Your Birthday Surprise ❤️
+</button>
+
+</header>
+
+<section class="love-note">
+
+<h2>❤️ Seven Beautiful Years Together ❤️</h2>
+
+<p>
+Happy Birthday, My Love ❤️
+
+<br><br>
+
+It's hard to believe that seven beautiful years have passed since our journey began.
+
+<br><br>
+
+From the very first conversations to all the unforgettable memories we've created together, every moment has been special because of you.
+
+<br><br>
+
+Through happiness, challenges, laughter, tears, long talks, silly fights, and endless love, you've been my favorite person, my biggest support, and my greatest blessing.
+
+<br><br>
+
+Thank you for standing beside me, believing in us, and making every day brighter just by being part of my life.
+
+<br><br>
+
+Even after all these years, my heart still feels the same excitement, comfort, and happiness whenever I'm with you.
+
+<br><br>
+
+No matter where life takes us, one thing will never change — I will always choose you, every single day. ❤️✨
+</p>
+
+</section>
+
+<section class="gallery">
+
+<div class="card">
+<img src="YOUR-IMAGE-1.jpg" alt="">
+<p>❤️ One of the countless memories we'll cherish forever</p>
+</div>
+
+<div class="card">
+<img src="YOUR-IMAGE-2.jpg" alt="">
+<p>😂 Every moment with you becomes a beautiful memory</p>
+</div>
+
+<div class="card">
+<img src="YOUR-IMAGE-3.jpg" alt="">
+<p>✨ My favorite person, my favorite place, my favorite feeling</p>
+</div>
+
+</section>
+
+<section class="reasons">
+
+<h2>💕 7 Years of Loving You 💕</h2>
+
+<div class="reason-box">
+❤️ Seven years later and my heart still skips a beat whenever I see you.
+</div>
+
+<div class="reason-box">
+🌍 No matter where life takes us, home will always be wherever you are.
+</div>
+
+<div class="reason-box">
+😂 Thank you for filling my life with laughter, happiness, and countless unforgettable memories.
+</div>
+
+<div class="reason-box">
+🤝 Through every high and low, we've faced everything together and come out stronger.
+</div>
+
+<div class="reason-box">
+✨ You have a magical way of turning ordinary moments into extraordinary memories.
+</div>
+
+<div class="reason-box">
+💌 Every year with you feels like a blessing I never take for granted.
+</div>
+
+<div class="reason-box">
+🌹 Thank you for loving me, supporting me, and accepting me exactly as I am.
+</div>
+
+<div class="reason-box">
+🎂 Today we celebrate not only your birthday but also the amazing person you are.
+</div>
+
+<div class="reason-box">
+💕 My favorite love story has always been ours and always will be.
+</div>
+
+<div class="reason-box">
+♾️ Seven years down, forever to go.
+</div>
+
+</section>
+
+<section class="cake-section">
+<h2>🎂 Virtual Cake Cutting Moment! 🎂</h2>
+<div class="cake-container">
+<div class="cake-plate"></div>
+<div class="cake-tier tier-bottom"></div>
+<div class="cake-tier tier-top">
+<div class="frosting"></div>
+</div>
+<div class="candle" id="birthdayCandle">
+<div class="candle-wick"></div>
+<div class="candle-flame"></div>
+<div class="smoke"></div>
+</div>
+</div>
+<button class="blow-btn" id="blowBtn">Blow Out Candle 🎂</button>
+</section>
+
+<section class="gift-section">
+<h2>🎁 Choose Your Birthday Gift ❤️</h2>
+<p>Choose one... but remember, the best gift is already ours 💕</p>
+
+<div class="boxes-grid">
+
+<div class="gift-box" onclick="openGift(1)">
+<div class="icon">💍</div>
+<p>Gift Box A</p>
+</div>
+
+<div class="gift-box" onclick="openGift(2)">
+<div class="icon">✈️</div>
+<p>Gift Box B</p>
+</div>
+
+<div class="gift-box" onclick="openGift(3)">
+<div class="icon">❤️</div>
+<p>Gift Box C</p>
+</div>
+
+</div>
+</section>
+
+<section class="final">
+
+<h2>❤️ One Last Thing... ❤️</h2>
+
+<p>
+Happy Birthday to the most special person in my life ❤️
+
+<br><br>
+
+Thank you for seven unforgettable years filled with love, trust, laughter, adventures, and beautiful memories.
+
+<br><br>
+
+Every day spent with you has been a gift, and every memory we've created together holds a special place in my heart.
+
+<br><br>
+
+I hope this birthday brings you as much happiness as you've brought into my life.
+
+<br><br>
+
+May all your dreams come true, may your smile never fade, and may life always bless you with joy, success, and endless love.
+
+<br><br>
+
+No matter how many birthdays come and go, my favorite part of every year will always be having you by my side.
+
+<br><br>
+
+I love you more than words can ever express, and I can't wait to create many more beautiful memories together.
+
+<br><br>
+
+Happy Birthday, My Love ❤️✨
+</p>
+
+<div class="signature">
+Forever Yours ❤️
+</div>
+
+</section>
+
+<footer>
+Made with ❤️, 7 years of memories, countless laughs, and a lifetime of love ✨
+</footer>
+<!-- --- SURPRISE POPUP WINDOW --- -->
+<div class="popup" id="popup">
+<img src="./download.webp" alt="Surprise" class="popup-img">
+<h3>Surprise ledu Haha..😁</h3>
+<p>
+Surprise Lu kavalante Return Birthday chocolate Evvali😝
+<br><br>
+Now go enjoy your birthday🎆🎉
+</p>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<script>
+
+/* Floating Hearts */
+
+const heartContainer = document.querySelector('.hearts');
+
+setInterval(()=>{
+
+    const heart = document.createElement('span');
+
+    const hearts = ['💖','💕','💗','💘','🌸','✨'];
+
+    heart.innerHTML = hearts[Math.floor(Math.random()*hearts.length)];
+
+    heart.style.left = Math.random()*100 + 'vw';
+
+    heart.style.animationDuration = (Math.random()*4 + 5) + 's';
+
+    heartContainer.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },10000);
+
+},400);
+
+/* --- AUDIO TOGGLE INTERACTION --- */
+const musicToggle = document.getElementById('musicToggle');
+const audio = document.getElementById('bdayAudio');
+musicToggle.addEventListener('click', () => {
+    if (audio.paused) {
+        audio.play().catch(e => console.log("Audio setup fallback activated"));
+        musicToggle.innerHTML = '⏸️ Pause Bday Audio';
+    } else {
+        audio.pause();
+        musicToggle.innerHTML = '🎵 Play Bday Audio';
+    }
+});
+
+/* Surprise Button */
+
+const btn = document.getElementById('surpriseBtn');
+
+btn.addEventListener('click',()=>{
+
+    confetti({
+        particleCount:350,
+        spread:150,
+        origin:{y:0.6},
+        colors:['#ec4899','#f9a8d4','#8b5cf6','#ffffff']
+    });
+
+    document.getElementById('popup').classList.add('show');
+
+    btn.innerHTML = '💖Have Fun';
+
+    setTimeout(()=>{
+        document.getElementById('popup').classList.remove('show');
+    },6000);
+
+});
+
+/* Double Click Surprise */
+
+window.addEventListener('dblclick',()=>{
+
+    confetti({
+        particleCount:500,
+        spread:180
+    });
+
+    alert('😭✨ okay but our friendship is actually elite');
+
+});
+
+/* Hover Chaos Effect */
+
+const boxes = document.querySelectorAll('.reason-box');
+
+boxes.forEach(box=>{
+
+    box.addEventListener('mouseenter',()=>{
+
+        confetti({
+            particleCount:25,
+            spread:60,
+            origin:{
+                x:Math.random(),
+                y:Math.random()
+            },
+            colors:['#ff4d6d','#ff85a1','#ffffff','#f9a8d4']
+        });
+
+        box.style.transform =
+        "scale(1.03) rotate(" + (Math.random()*4-2) + "deg)";
+
+        setTimeout(()=>{
+            box.style.transform = "";
+        },300);
+
+    });
+
+});
+
+/* --- ADDED INTERACTIVE CAKE SCRIPT --- */
+const blowBtn = document.getElementById('blowBtn');
+const candle = document.getElementById('birthdayCandle');
+
+blowBtn.addEventListener('click', () => {
+    if(!candle.classList.contains('blown-out')) {
+        // Trigger blown out animation and smoke
+        candle.classList.add('blown-out');
+        blowBtn.innerHTML = '✨ HAPPY BIRTHDAY! 🥳';
+        
+        // Massive celebratory confetti pop
+        confetti({
+            particleCount: 200,
+            spread: 100,
+            origin: { y: 0.7 },
+            colors: ['#ff4d6d', '#ff85a1', '#a855f7', '#7c3aed', '#ffd200']
+        });
+    } else {
+        // Reset option if they want to do it again
+        candle.classList.remove('blown-out');
+        blowBtn.innerHTML = 'Blow Out Candle 🎂';
+    }
+});
+
+/* --- MYSTERY RIGGED GIFT BOXES LOGIC --- */
+function openGift(boxNumber) {
+    if(boxNumber === 1) {
+        alert("📱 iPhone 17 Pro Max Unlocked! \n\n...In your dreams! 😂 Moving on to next box please.");
+    } else if(boxNumber === 2) {
+        alert("✈️ All-Expenses Paid Luxury Flight ticket to jaipur! \n\nTransaction Failed: Insufficient balance in 'Mouna' bank account. 🥲💸");
+    } else if(boxNumber === 3) {
+        confetti({
+            particleCount: 150,
+            spread: 80
+        });
+        alert("👑 Grand Prize Won: Elite Internet Best Wishes, Infinite Daily Chaos & Real Lifetime Friendship! 💖✨ \n\nThis one is 100% valid and non-refundable!");
+    }
+}
+
+
+
+</script>
+
+</body>
+</html>
